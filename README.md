@@ -1,7 +1,7 @@
 # Our method
 
 Experiment code for our method. The study builds on the fixed-budget
-protocol of the earlier study (arXiv:2611.16895). The untouched upstream
+protocol of the earlier study. The untouched upstream
 repository is not vendored here, and the drivers below call it from a fixed
 path.
 
