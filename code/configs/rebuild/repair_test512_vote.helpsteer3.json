@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "request_id": "helpsteer3_test512_repair1",
+  "status": "approved",
+  "target": {
+    "vote_id": "helpsteer3_d9f704de5736dd1a:cheap:2:AB",
+    "pair_id": "helpsteer3_d9f704de5736dd1a",
+    "judge_id": "cheap",
+    "sample_index": 2,
+    "order": "AB"
+  },
+  "repair": {
+    "max_repair_attempts": 1,
+    "attempt": 4,
+    "batch_size": 1,
+    "physical_gpu": 3
+  },
+  "expected_panel": {
+    "pair_count": 512,
+    "judge_ids": ["cheap", "strong"],
+    "votes_per_pair_per_judge": 8,
+    "pre_repair_valid_vote_count": 8191,
+    "post_repair_valid_vote_count": 8192
+  },
+  "policy_frozen_before_sampling": true,
+  "original_artifacts_mutation_allowed": false,
+  "copy_or_synthetic_allowed": false,
+  "test_human_labels_used_by_repair": false,
+  "test_results_used_for_sampling": false,
+  "second_repair_allowed": false
+}

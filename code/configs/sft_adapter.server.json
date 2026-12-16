@@ -1,0 +1,34 @@
+{
+  "model_name": "qwen2.5-7B",
+  "base_model_path": "/97/fr/human-synthetic-ext/artifacts/base_snapshots/qwen2.5-7B",
+  "base_model_revision": "REPLACE_WITH_FULL_40_CHARACTER_COMMIT",
+  "dataset": "synthetic_helpfulness",
+  "train_size": 32,
+  "data_dir": "/97/fr/human-synthetic-ext/artifacts/prepared",
+  "models_dir": "/97/fr/human-synthetic-ext/artifacts/models_adapter_only",
+  "results_csv": null,
+  "wandb_project": "tuning",
+  "gpu_count": 1,
+  "model_load": {
+    "max_seq_length": 1024,
+    "dtype": null,
+    "load_in_4bit": false
+  },
+  "lora": {
+    "random_state": 42
+  },
+  "training": {
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 16,
+    "num_train_epochs": 2,
+    "learning_rate": 0.00005,
+    "warmup_ratio": 0.1,
+    "optim": "adamw_8bit",
+    "weight_decay": 0.01,
+    "lr_scheduler_type": "cosine",
+    "logging_steps": 1,
+    "save_steps": 1000,
+    "seed": 42,
+    "report_to": ["wandb"]
+  }
+}

@@ -1,0 +1,4 @@
+run_id,task,model,budget_id,seed,method,budget,cost_unit,candidate_pool_id,shared_sft_id,training_token_budget,dpo_beta,status
+dpo_8dbaa04fe5a63836,helpfulness,qwen2.5-7B,B0,13,uniform_soft,1.0,gpu_hour,REPLACE_WITH_MANIFEST_SHA256,sft_23f949aa918843e4,1000000,0.1,pending
+dpo_96646859adcb371f,helpfulness,qwen2.5-7B,B0,13,uncertainty,1.0,gpu_hour,REPLACE_WITH_MANIFEST_SHA256,sft_23f949aa918843e4,1000000,0.1,pending
+dpo_4696d239ba50c844,helpfulness,qwen2.5-7B,B0,13,update_risk,1.0,gpu_hour,REPLACE_WITH_MANIFEST_SHA256,sft_23f949aa918843e4,1000000,0.1,pending

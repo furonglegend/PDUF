@@ -1,0 +1,17 @@
+{
+  "candidate_pool_id": "REPLACE_WITH_MANIFEST_SHA256",
+  "tasks": ["helpfulness", "summarization"],
+  "models": ["qwen2.5-7B", "olmo3-7B"],
+  "budgets": [
+    {"id": "0.5B0", "value": 0.5, "unit": "gpu_hour"},
+    {"id": "B0", "value": 1.0, "unit": "gpu_hour"},
+    {"id": "2B0", "value": 2.0, "unit": "gpu_hour"}
+  ],
+  "seeds": [13, 37, 101],
+  "methods": ["uniform_hard", "uniform_soft", "uncertainty", "fixed_cascade", "random_strong_vote", "sensitivity_only", "sharp_adapted", "w_sharp_adapted", "active_dpo_strong_vote_adapted", "update_risk"],
+  "active_dpo_lambda": 0.25,
+  "training_token_budget": 1000000,
+  "nonpositive_score_action": "continue",
+  "dpo_beta": 0.1,
+  "output_dir": "artifacts/matrix_main"
+}

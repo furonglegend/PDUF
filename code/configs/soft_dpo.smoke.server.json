@@ -1,0 +1,20 @@
+{
+  "model_name": "qwen2.5-7B",
+  "shared_sft_checkpoint": "/97/fr/human-synthetic-ext/artifacts/models/qwen2.5-7B_sft-synthetic_helpfulness-32",
+  "pairs_path": "/97/fr/human-synthetic-ext/artifacts/prepared/slices/smoke32/canonical_pairs.jsonl",
+  "labels_path": "/97/fr/human-synthetic-ext/artifacts/smoke/soft_labels.jsonl",
+  "output_dir": "/97/fr/human-synthetic-ext/artifacts/models/qwen-smoke32-soft-dpo",
+  "beta": 0.1,
+  "seed": 13,
+  "max_length": 1024,
+  "gpu_count": 1,
+  "micro_batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "epochs": 2,
+  "learning_rate": 0.000005,
+  "optim": "adamw_8bit",
+  "warmup_ratio": 0.1,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "save_merged": true
+}

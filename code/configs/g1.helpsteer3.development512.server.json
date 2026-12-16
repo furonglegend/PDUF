@@ -1,0 +1,31 @@
+{
+  "split": "development",
+  "bins": 10,
+  "calibration": {
+    "votes_path": "/97/fr/human-synthetic-ext/artifacts/vote_collection/helpsteer3_development512/votes.jsonl",
+    "labels_path": "/97/fr/human-synthetic-ext/artifacts/prepared/g1/helpsteer3_development512/historical_human_labels.jsonl",
+    "methods": [
+      {"name": "identity_raw", "type": "identity"},
+      {
+        "name": "per_judge_logistic",
+        "type": "per_judge",
+        "calibrator_path": "/97/fr/human-synthetic-ext/artifacts/g1/calibrators/helpsteer3_per_judge_logistic.json",
+        "evaluation_path": "/97/fr/human-synthetic-ext/artifacts/g1/evaluation/per_judge_logistic_development.json"
+      },
+      {
+        "name": "history_logistic",
+        "type": "history",
+        "calibrator_path": "/97/fr/human-synthetic-ext/artifacts/g1/calibrators/helpsteer3_history_logistic.json",
+        "evaluation_path": "/97/fr/human-synthetic-ext/artifacts/g1/evaluation/history_development.json"
+      }
+    ]
+  },
+  "proxy": {
+    "calibration_method": "history_logistic",
+    "sensitivities_path": "/97/fr/human-synthetic-ext/artifacts/g1/sensitivity/helpsteer3_development512_seed13/sensitivities.jsonl",
+    "sensitivity_summary_path": "/97/fr/human-synthetic-ext/artifacts/g1/sensitivity/helpsteer3_development512_seed13/sensitivity_summary.json",
+    "pairs_path": "/97/fr/human-synthetic-ext/artifacts/prepared/g1/helpsteer3_development512/canonical_pairs.jsonl"
+  },
+  "output_dir": "/97/fr/human-synthetic-ext/artifacts/g1/development512",
+  "make_figures": true
+}

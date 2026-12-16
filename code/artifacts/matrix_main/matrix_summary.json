@@ -1,0 +1,45 @@
+{
+  "budgets": [
+    {
+      "id": "0.5B0",
+      "unit": "gpu_hour",
+      "value": 0.5
+    },
+    {
+      "id": "B0",
+      "unit": "gpu_hour",
+      "value": 1.0
+    },
+    {
+      "id": "2B0",
+      "unit": "gpu_hour",
+      "value": 2.0
+    }
+  ],
+  "candidate_pool_id": "REPLACE_WITH_MANIFEST_SHA256",
+  "dpo_beta": 0.1,
+  "methods": [
+    "uniform_hard",
+    "uniform_soft",
+    "uncertainty",
+    "fixed_cascade",
+    "update_risk"
+  ],
+  "models": [
+    "qwen2.5-7B",
+    "olmo3-7B"
+  ],
+  "run_count": 180,
+  "seeds": [
+    13,
+    37,
+    101
+  ],
+  "shared_sft_count": 12,
+  "status": "planned_not_run",
+  "tasks": [
+    "helpfulness",
+    "summarization"
+  ],
+  "training_token_budget": 1000000
+}

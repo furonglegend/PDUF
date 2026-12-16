@@ -1,0 +1,8 @@
+{
+  "votes_path": "/97/fr/human-synthetic-ext/artifacts/vote_collection/helpsteer3_calibration1024/votes.jsonl",
+  "labels_path": "/97/fr/human-synthetic-ext/artifacts/prepared/g1/helpsteer3_calibration1024/historical_human_labels.jsonl",
+  "output_path": "/97/fr/human-synthetic-ext/artifacts/g1/calibrators/helpsteer3_per_judge_logistic.json",
+  "method": "logistic",
+  "min_pairs": 128,
+  "l2": 0.001
+}

@@ -1,0 +1,17 @@
+{
+  "model_name": "qwen2.5-7B",
+  "shared_sft_adapter": "/97/fr/human-synthetic-ext/artifacts/models_adapter_only/qwen2.5-7B_sft-synthetic_helpfulness-1024/adapter",
+  "shared_sft_adapter_metadata": "/97/fr/human-synthetic-ext/artifacts/models_adapter_only/qwen2.5-7B_sft-synthetic_helpfulness-1024/sft_adapter_metadata.json",
+  "base_model_path": "/97/fr/human-synthetic-ext/hf-cache/models--unsloth--Qwen2.5-7B/snapshots/86e6e1eccea424c7fb77d59f7d2a9125c0673bfd",
+  "base_model_revision": "86e6e1eccea424c7fb77d59f7d2a9125c0673bfd",
+  "pairs_path": "/97/fr/human-synthetic-ext/artifacts/prepared/g1/helpsteer3_development512/canonical_pairs.jsonl",
+  "output_dir": "/97/fr/human-synthetic-ext/artifacts/g1/sensitivity/helpsteer3_development512_logit_seed13",
+  "beta": 0.1,
+  "seed": 13,
+  "max_length": 8192,
+  "mode": "logit",
+  "use_gradient_checkpointing": false,
+  "gpu_count": 1,
+  "projection_dim": 128,
+  "projection_seed": 101
+}

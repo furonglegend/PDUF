@@ -1,0 +1,33 @@
+{
+  "split": "development",
+  "bins": 10,
+  "calibration": {
+    "votes_path": "artifacts/development/votes.jsonl",
+    "labels_path": "data/development_historical_human_labels.jsonl",
+    "methods": [
+      {
+        "name": "identity_raw",
+        "type": "identity"
+      },
+      {
+        "name": "per_judge_logistic",
+        "type": "per_judge",
+        "calibrator_path": "artifacts/calibration/per_judge_logistic.json",
+        "evaluation_path": "artifacts/calibration/per_judge_logistic_development_evaluation.json"
+      },
+      {
+        "name": "history_logistic",
+        "type": "history",
+        "calibrator_path": "artifacts/calibration/history_logistic.json",
+        "evaluation_path": "artifacts/calibration/history_logistic_development_evaluation.json"
+      }
+    ]
+  },
+  "proxy": {
+    "calibration_method": "history_logistic",
+    "sensitivities_path": "artifacts/sensitivity/development.projected.jsonl",
+    "active_dpo_lambda": 0.25
+  },
+  "output_dir": "artifacts/g1/development",
+  "make_figures": false
+}

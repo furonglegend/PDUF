@@ -1,0 +1,5 @@
+{
+  "results_path": "artifacts/results/real_run_records.jsonl",
+  "matrix_path": "artifacts/matrix_main/experiment_matrix.jsonl",
+  "output_dir": "artifacts/summary"
+}

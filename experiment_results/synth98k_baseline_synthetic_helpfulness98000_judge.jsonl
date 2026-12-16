@@ -1,0 +1,1 @@
+{"judge_model": "/98/fr_hs_ext/base_gptoss", "trained_model": "/98/fr_hs_ext/eval/synth98k_baseline_synthetic_helpfulness98000_gen.jsonl", "trained_wins": 1739, "total": 2048, "win_rate": 0.84912109375}

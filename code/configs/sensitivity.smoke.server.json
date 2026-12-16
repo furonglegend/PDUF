@@ -1,0 +1,13 @@
+{
+  "model_name": "qwen2.5-7B",
+  "model_path": "/97/fr/human-synthetic-ext/artifacts/models/qwen2.5-7B_sft-synthetic_helpfulness-32",
+  "pairs_path": "/97/fr/human-synthetic-ext/artifacts/prepared/slices/smoke32/canonical_pairs.jsonl",
+  "output_dir": "/97/fr/human-synthetic-ext/artifacts/smoke/sensitivity",
+  "beta": 0.1,
+  "seed": 13,
+  "max_length": 1024,
+  "mode": "exact",
+  "gpu_count": 1,
+  "projection_dim": 128,
+  "projection_seed": 101
+}

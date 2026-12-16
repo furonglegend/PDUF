@@ -1,0 +1,8 @@
+{
+  "calibrator_path": "/97/fr/human-synthetic-ext/artifacts/g1/calibrators/helpsteer3_per_judge_logistic.json",
+  "votes_path": "/97/fr/human-synthetic-ext/artifacts/vote_collection/helpsteer3_development512/votes.jsonl",
+  "labels_path": "/97/fr/human-synthetic-ext/artifacts/prepared/g1/helpsteer3_development512/historical_human_labels.jsonl",
+  "output_path": "/97/fr/human-synthetic-ext/artifacts/g1/evaluation/per_judge_logistic_development.json",
+  "evaluation_split": "development",
+  "bins": 10
+}

@@ -1,0 +1,11 @@
+{
+  "candidate_pool_id": "REPLACE_WITH_MANIFEST_SHA256",
+  "tasks": ["helpfulness"],
+  "models": ["qwen2.5-7B"],
+  "budgets": [{"id": "B0", "value": 1.0, "unit": "gpu_hour"}],
+  "seeds": [13],
+  "methods": ["uniform_soft", "uncertainty", "update_risk"],
+  "training_token_budget": 1000000,
+  "dpo_beta": 0.1,
+  "output_dir": "artifacts/matrix_micro"
+}

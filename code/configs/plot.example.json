@@ -1,0 +1,5 @@
+{
+  "summary_path": "artifacts/summary/summary.csv",
+  "output_dir": "artifacts/figures",
+  "cost_field": "total_cost"
+}

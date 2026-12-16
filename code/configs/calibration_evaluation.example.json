@@ -1,0 +1,8 @@
+{
+  "calibrator_path": "artifacts/calibration/calibrators.json",
+  "votes_path": "artifacts/development/votes.jsonl",
+  "labels_path": "data/development_historical_human_labels.jsonl",
+  "output_path": "artifacts/calibration/development_evaluation.json",
+  "evaluation_split": "development",
+  "bins": 10
+}

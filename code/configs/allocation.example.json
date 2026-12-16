@@ -1,0 +1,25 @@
+{
+  "method": "update_risk",
+  "budget": 8.0,
+  "cost_unit": "gpu_hour",
+  "pairs_path": "artifacts/data/pairs.jsonl",
+  "votes_path": "artifacts/votes/votes.jsonl",
+  "sensitivities_path": "artifacts/sensitivity/round_0.jsonl",
+  "sensitivity_summary_path": "artifacts/sensitivity/sensitivity_summary.json",
+  "controller_cost_per_second": 0.0001,
+  "calibrator_path": "artifacts/calibration/calibrators.json",
+  "output_dir": "artifacts/allocation/update_risk",
+  "default_judge": "cheap",
+  "judges": {
+    "cheap": {"information_weight": 1.0},
+    "strong": {"information_weight": 1.0}
+  },
+  "initial_votes_per_pair": 2,
+  "nonpositive_score_action": "continue",
+  "beta_prior": 1.0,
+  "selection_cost_per_action": 0.0,
+  "fixed_cascade": {
+    "max_cheap_votes": 8,
+    "uncertainty_threshold": 0.05
+  }
+}

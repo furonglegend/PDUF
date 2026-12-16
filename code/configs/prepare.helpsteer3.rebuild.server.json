@@ -1,0 +1,14 @@
+{
+  "root_dir": "/home/fr/human-synthetic-ext-rebuild",
+  "output_dir": "artifacts/prepared",
+  "seed": 13,
+  "sources": [
+    {
+      "name": "helpsteer3",
+      "kind": "helpsteer3",
+      "path_globs": ["data/helpsteer3/*.jsonl.gz"],
+      "revision": "f6d145777bcbde96137596340fab89793acd1031",
+      "group_split": {"calibration": 0.7, "development": 0.15, "test": 0.15}
+    }
+  ]
+}

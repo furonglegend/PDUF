@@ -1,0 +1,86 @@
+{
+ "98k reference": {
+  "n": 2048,
+  "median": 265,
+  "mean": 331.6,
+  "distinct2": 0.6887
+ },
+ "reference budget, seed 42": {
+  "n": 2048,
+  "median": 246,
+  "mean": 315.3,
+  "distinct2": 0.6867
+ },
+ "cross-stage, 769": {
+  "n": 2048,
+  "median": 319,
+  "mean": 356.9,
+  "distinct2": 0.6383
+ },
+ "cross-stage, 640": {
+  "n": 2048,
+  "median": 306,
+  "mean": 343.6,
+  "distinct2": 0.6562
+ },
+ "human preference, 769": {
+  "n": 2048,
+  "median": 119,
+  "mean": 148.2,
+  "distinct2": 0.6582
+ },
+ "human preference, repeated": {
+  "n": 2048,
+  "median": 279,
+  "mean": 306.6,
+  "distinct2": 0.6155
+ },
+ "human preference, 2,048": {
+  "n": 2048,
+  "median": 123,
+  "mean": 159.7,
+  "distinct2": 0.6667
+ },
+ "human preference, 4,096": {
+  "n": 2048,
+  "median": 168,
+  "mean": 200.7,
+  "distinct2": 0.678
+ },
+ "mixed supervised stage": {
+  "n": 2048,
+  "median": 224,
+  "mean": 320.0,
+  "distinct2": 0.6442
+ },
+ "mixed preference stage": {
+  "n": 2048,
+  "median": 242,
+  "mean": 304.6,
+  "distinct2": 0.6876
+ },
+ "human both stages": {
+  "n": 2048,
+  "median": 152,
+  "mean": 184.4,
+  "distinct2": 0.5912
+ },
+ "human preference, equal steps": {
+  "n": 2048,
+  "median": 187,
+  "mean": 221.3,
+  "distinct2": 0.6842
+ },
+ "supervised only, synthetic": {
+  "n": 2048,
+  "median": 120,
+  "mean": 149.5,
+  "distinct2": 0.6595
+ },
+ "supervised only, human": {
+  "n": 2048,
+  "median": 149,
+  "mean": 182.5,
+  "distinct2": 0.588
+ }
+}

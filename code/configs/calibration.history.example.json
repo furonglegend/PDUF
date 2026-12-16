@@ -1,0 +1,9 @@
+{
+  "votes_path": "artifacts/calibration/votes.jsonl",
+  "labels_path": "data/isolated_historical_human_labels.jsonl",
+  "output_path": "artifacts/calibration/history_joint_calibrator.json",
+  "method": "history_logistic",
+  "min_pairs": 20,
+  "history_vote_counts": [2, 4, 8],
+  "l2": 0.001
+}

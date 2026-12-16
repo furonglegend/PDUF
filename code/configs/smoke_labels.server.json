@@ -1,0 +1,6 @@
+{
+  "engineering_only": true,
+  "expected_pair_count": 32,
+  "pairs_path": "/97/fr/human-synthetic-ext/artifacts/prepared/slices/smoke32/canonical_pairs.jsonl",
+  "output_dir": "/97/fr/human-synthetic-ext/artifacts/smoke"
+}

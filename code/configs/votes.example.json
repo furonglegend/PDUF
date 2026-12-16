@@ -1,0 +1,5 @@
+{
+  "input_path": "data/raw_votes.jsonl",
+  "output_dir": "artifacts/votes",
+  "require_balanced": true
+}

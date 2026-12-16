@@ -1,0 +1,17 @@
+{
+  "task": "helpfulness",
+  "pairs_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/prepared/g1/helpsteer3_calibration1024/canonical_pairs.jsonl",
+  "expected_pair_count": 1024,
+  "output_dir": "/home/fr/human-synthetic-ext-rebuild/artifacts/vote_collection/helpsteer3_calibration1024",
+  "votes_per_pair_per_judge": 8,
+  "judges": {
+    "cheap": {"model": "Qwen/Qwen3-8B", "revision": "b968826d9c46dd6066d109eabc6255188de91218", "tensor_parallel_size": 1},
+    "strong": {"model": "Qwen/Qwen3-32B", "revision": "9216db5781bf21249d130ec9da846c4624c16137", "tensor_parallel_size": 4}
+  },
+  "sampling": {"min_tokens": 10, "max_tokens": 4096, "temperature": 0.6, "top_p": 0.95, "top_k": 20, "min_p": 0.0, "presence_penalty": 1.5},
+  "chat_template_kwargs": {"enable_thinking": true},
+  "seed": 13,
+  "batch_size": 16,
+  "max_model_len": 12288,
+  "gpu_memory_utilization": 0.85
+}

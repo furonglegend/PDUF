@@ -1,0 +1,4 @@
+{
+  "calibrator_path": "artifacts/calibration/calibrators.json",
+  "output_dir": "artifacts/calibration/figures"
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "policy_id": "helpsteer3_calibration1024_missing_cheap_vote_repair_v1",
+  "status": "frozen",
+  "policy_frozen_before_sampling": true,
+  "original_artifacts_mutation_allowed": false,
+  "copy_or_synthetic_allowed": false,
+  "calibration_human_labels_used_by_repair": false,
+  "test_labels_read": false,
+  "test_results_read_or_modified": false,
+  "source_manifest_status_required": "completed",
+  "source_valid_panel_ready_required": false,
+  "source_collection_config_path": "/home/fr/human-synthetic-ext-rebuild/code/configs/rebuild/collect_votes.helpsteer3.calibration1024.server.json",
+  "source_collection_config_sha256": "ee784c351f3d7f36cf77610e18b66413453166c6a7957db644114dea6ab8750b",
+  "source_collection_config_snapshot_sha256": "954236a829ecaadcd367d3be3a246acfc682d037974e8227074b30d650105cc1",
+  "source_pairs_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/prepared/g1/helpsteer3_calibration1024/canonical_pairs.jsonl",
+  "source_pairs_sha256": "ad6df150ac169d5c488f0fbd48ff2d3ea13f419cee4c99cd516bf7a3db56d72c",
+  "source_collection_output_dir": "/home/fr/human-synthetic-ext-rebuild/artifacts/vote_collection/helpsteer3_calibration1024",
+  "source_collection_manifest_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/vote_collection/helpsteer3_calibration1024/collection_manifest.json",
+  "source_votes_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/vote_collection/helpsteer3_calibration1024/votes.jsonl",
+  "source_raw_votes_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/vote_collection/helpsteer3_calibration1024/raw_votes.jsonl",
+  "source_collection_signature": "vote_collection_d3d1895264a8cfdc71812fb5b021d0af76b0e37ac76280f9a62ccbe64cb14c20",
+  "target": {
+    "vote_id": "helpsteer3_e8459d53e3400a46:cheap:4:AB",
+    "pair_id": "helpsteer3_e8459d53e3400a46",
+    "judge_id": "cheap",
+    "sample_index": 4,
+    "order": "AB",
+    "parent_attempt_indices": [0, 1, 2, 3]
+  },
+  "parent_raw_sha256": [
+    {"attempt": 0, "sha256": "ca5ea121eb081f862a18b18e3c86efe668341f63ea99460cf1040e2617bec2a0"},
+    {"attempt": 1, "sha256": "3197a92dcf903822722ecacc843de28f61fbacc432787968898180df28b36b7d"},
+    {"attempt": 2, "sha256": "3a2c276ae98cfa8d3a807bd52f9f4393aaa3fdcaead7a0fc37c5d97283d1f09f"},
+    {"attempt": 3, "sha256": "79e35be6aaff64e841fd232feb8991e23bd61d20bc45c88da27ecd9346c1b70e"}
+  ],
+  "repair": {
+    "max_repair_attempts": 1,
+    "attempt": 4,
+    "seed": 4000000017,
+    "batch_size": 1,
+    "physical_gpu": 1,
+    "tensor_parallel_size": 1
+  },
+  "model": {
+    "model": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "sampling": {
+    "min_tokens": 10,
+    "max_tokens": 4096,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 1.5
+  },
+  "chat_template_kwargs": {"enable_thinking": true},
+  "max_model_len": 12288,
+  "gpu_memory_utilization": 0.85,
+  "prompt_builder": "budgeted_pref.vote_collection.build_judge_messages",
+  "parser": "budgeted_pref.votes.parse_raw_choice",
+  "normalizer": "budgeted_pref.votes.normalize_vote",
+  "code_hash_algorithm": "sha256_file",
+  "repair_output_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/vote_collection/helpsteer3_calibration1024_repair/repair_output.json",
+  "repair_lock_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/vote_collection/helpsteer3_calibration1024_repair/repair.lock",
+  "final_votes_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/vote_collection/helpsteer3_calibration1024/final_votes.jsonl",
+  "final_votes_manifest_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/vote_collection/helpsteer3_calibration1024/final_votes_manifest.json",
+  "expected_panel": {
+    "pair_count": 1024,
+    "judge_ids": ["cheap", "strong"],
+    "votes_per_pair_per_judge": 8,
+    "pre_repair_valid_vote_count": 16383,
+    "post_repair_valid_vote_count": 16384
+  },
+  "merge_rule": "only_completed_source_and_one_real_valid_target_repair_may_create_final_votes",
+  "invalid_repair_rule": "stop_without_seed_change_or_additional_sampling"
+}

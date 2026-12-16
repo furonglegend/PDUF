@@ -1,0 +1,10 @@
+{
+  "input_path": "data/raw_pairs.jsonl",
+  "output_dir": "artifacts/data",
+  "metadata": {
+    "dataset": "REPLACE_WITH_DATASET_ID",
+    "revision": "REPLACE_WITH_IMMUTABLE_REVISION",
+    "split": "train",
+    "license": "VERIFY_BEFORE_USE"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "request_id": "helpsteer3_calibration1024_replacement1",
+  "status": "approved",
+  "removed_pair_id": "helpsteer3_e8459d53e3400a46",
+  "selection_seed": 13,
+  "selection_rule": "deterministic_slices/grouped-slice/v1",
+  "panel_pair_count": 1024,
+  "replacement_rank_after_panel": 1,
+  "single_replacement_only": true,
+  "no_second_candidate": true,
+  "human_label_used_for_selection": false,
+  "votes_used_for_selection": false,
+  "cost_used_for_selection": false,
+  "test_results_used_for_selection": false,
+  "test_labels_read": false,
+  "test_results_read_or_modified": false
+}

@@ -1,0 +1,10 @@
+{
+  "host": "user@server",
+  "workdir": "/path/to/experiment",
+  "commands": {
+    "sft": "python remote_sft_entrypoint.py --config configs/server_sft.json",
+    "dpo": "python remote_dpo_entrypoint.py --config configs/server_dpo.json --beta 0.1",
+    "generate": "python remote_generate_entrypoint.py --config configs/server_generate.json",
+    "judge": "python remote_judge_entrypoint.py --config configs/server_judge.json --balanced-orders"
+  }
+}

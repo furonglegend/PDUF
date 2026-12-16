@@ -1,0 +1,25 @@
+{
+  "method": "active_dpo_strong_vote_adapted",
+  "budget": 8.0,
+  "cost_unit": "gpu_hour",
+  "pairs_path": "artifacts/data/pairs.jsonl",
+  "votes_path": "artifacts/votes/votes.jsonl",
+  "sensitivities_path": "artifacts/sensitivity/round_0.projected.jsonl",
+  "sensitivity_summary_path": "artifacts/sensitivity/sensitivity_summary.projected.json",
+  "projection_dim": 256,
+  "projection_seed": 17,
+  "active_dpo_lambda": 0.25,
+  "strong_judge": "strong",
+  "controller_cost_per_second": 0.0001,
+  "calibrator_path": "artifacts/calibration/calibrators.json",
+  "output_dir": "artifacts/allocation/active_dpo_strong_vote_adapted",
+  "default_judge": "cheap",
+  "judges": {
+    "cheap": {"information_weight": 1.0},
+    "strong": {"information_weight": 1.0}
+  },
+  "initial_votes_per_pair": 2,
+  "nonpositive_score_action": "continue",
+  "beta_prior": 1.0,
+  "selection_cost_per_action": 0.0
+}

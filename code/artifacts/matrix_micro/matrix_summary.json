@@ -1,0 +1,29 @@
+{
+  "budgets": [
+    {
+      "id": "B0",
+      "unit": "gpu_hour",
+      "value": 1.0
+    }
+  ],
+  "candidate_pool_id": "REPLACE_WITH_MANIFEST_SHA256",
+  "dpo_beta": 0.1,
+  "methods": [
+    "uniform_soft",
+    "uncertainty",
+    "update_risk"
+  ],
+  "models": [
+    "qwen2.5-7B"
+  ],
+  "run_count": 3,
+  "seeds": [
+    13
+  ],
+  "shared_sft_count": 1,
+  "status": "planned_not_run",
+  "tasks": [
+    "helpfulness"
+  ],
+  "training_token_budget": 1000000
+}

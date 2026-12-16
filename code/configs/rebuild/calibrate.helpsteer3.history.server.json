@@ -1,0 +1,9 @@
+{
+  "votes_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/vote_collection/helpsteer3_calibration1024/final_votes.jsonl",
+  "labels_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/prepared/g1/helpsteer3_calibration1024/historical_human_labels.jsonl",
+  "output_path": "/home/fr/human-synthetic-ext-rebuild/artifacts/g1/calibrators/helpsteer3_history_logistic.json",
+  "method": "history_logistic",
+  "history_vote_counts": [2, 4, 8],
+  "min_pairs": 128,
+  "l2": 0.001
+}
